@@ -6,3 +6,5 @@
 [Dixitque](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p19@0.4089,0.1530,0.05200,0.01611)
 
 [quae](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p19@0.4533,0.3485,0.01733,0.01580)
+
+[quod](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p19@0.4311,0.5458,0.01333,0.01146)
