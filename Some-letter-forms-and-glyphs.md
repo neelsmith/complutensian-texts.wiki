@@ -11,3 +11,6 @@
 
 
 [protulit](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p19@0.4013,0.6283,0.04222,0.01456)
+
+
+[secundum speciem suam](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p19@0.3551,0.6828,0.08889,0.01487)
