@@ -17,7 +17,7 @@
 
 [quae](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p19@0.4533,0.3485,0.01733,0.01580)
 
-[quod](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p19@0.4311,0.5458,0.01333,0.01146)
+[quod](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p19@0.4311,0.5458,0.01333,0.01146), and [quod](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p7@0.4222,0.5149,0.01556,0.01363)
 
 [quam](https://www.homermultitext.org/ict2/?urn=urn:cite2:citebne:complutensian.v1:v1p7@0.06978,0.5136,0.01867,0.01487)
 
