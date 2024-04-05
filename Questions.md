@@ -11,3 +11,5 @@ urn:cite2:citebne:complutensian.v1:v1p20@0.8320,0.4334,0.03778,0.01208
 urn:cite2:citebne:complutensian.v1:v1p20@0.8431,0.4557,0.02311,0.01053
 - “Et factum est ita”--> not translated in verses. 
 urn:cite2:citebne:complutensian.v1:v1p20@0.7382,0.4768,0.09111,0.01022
+
+Book 1 Verse 21: The glossed word "secundum" correlates to the Greek word "κατά", which is an inaccurate vocabulary gloss; in Gerome's translation he uses "super.
