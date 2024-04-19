@@ -16,4 +16,3 @@ Book 1 Verse 21: The glossed word "secundum" correlates to the Greek word "κα�
 
 Book 1 Verse 24: "eorum" urn:cite2:citebne:complutensian.v1:v1p21@0.3044,0.08519,0.03956,0.01301
 
-Book 2 Verse 11: Name "Phison." and place "Euilat." 
