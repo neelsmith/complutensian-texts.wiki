@@ -1,7 +1,7 @@
 **Abbreviations**
 - How often do abbreviations appear in the Latin glosses of the Targum Onkelos in comparison to the Latin glosses of the Septuagint?
 
--Does the expanded version of an abbreviated word appear in the text before it is abbreviated? Or can abbreviations occur without the expanded word appearing beforehand?
+- Does the expanded version of an abbreviated word appear in the text before it is abbreviated? Or can abbreviations occur without the expanded word appearing beforehand?
 
 Book 1 Verse 21: The glossed word "secundum" correlates to the Greek word "κατά", which is an inaccurate vocabulary gloss; in Jerome's translation he uses "super.
 
