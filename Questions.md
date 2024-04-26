@@ -3,6 +3,9 @@
 
 - Does the expanded version of an abbreviated word appear in the text before it is abbreviated? Or can abbreviations occur without the expanded word appearing beforehand?
 
+**Markings**
+- Why are there underlined phrases on page 22 of the Targum Onkelos Latin gloss?
+
 **Questions related to the Greek/Latin**
 
 - Book 1 Verse 21: The glossed word "secundum" correlates to the Greek word "κατά", which is an inaccurate vocabulary gloss; in Jerome's translation he uses "super.
