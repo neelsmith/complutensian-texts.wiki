@@ -16,5 +16,5 @@ urn:cite2:citebne:complutensian.v1:v1p22@0.2218,0.7770,0.2676,0.03098
 
 - Genesis: Chapter 2 Verse 5: "qr"? - Is this quia, or another word? urn:cite2:citebne:complutensian.v1:v1p22@0.2213,0.7354,0.2684,0.03810
 
--Genesis: Chapter 2 Verse 14: Hidecel instead of Tigris urn:cite2:citebne:complutensian.v1:v1p23@0.5271,0.6995,0.2671,0.02943
+-Genesis: Chapter 2 Verse 14: Hidecel in latin glass of Aramaic instead of Tigris which was in Jerome's latin and the Latin gloss of the septuagint. urn:cite2:citebne:complutensian.v1:v1p23@0.5271,0.6995,0.2671,0.02943
 
