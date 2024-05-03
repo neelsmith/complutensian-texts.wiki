@@ -5,6 +5,8 @@
 
 **Markings**
 - Why are there underlined phrases on page 22 of the Targum Onkelos Latin gloss?
+urn:cite2:citebne:complutensian.v1:v1p22@0.2218,0.7596,0.2684,0.02138
+urn:cite2:citebne:complutensian.v1:v1p22@0.2218,0.7770,0.2676,0.03098
 
 **Questions related to the Greek/Latin**
 
@@ -13,4 +15,6 @@
 - Genesis: Chapter 1 Verse 24: "eorum" urn:cite2:citebne:complutensian.v1:v1p21@0.3044,0.08519,0.03956,0.01301
 
 - Genesis: Chapter 2 Verse 5: "qr"? - Is this quia, or another word? urn:cite2:citebne:complutensian.v1:v1p22@0.2213,0.7354,0.2684,0.03810
+
+-Genesis: Chapter 2 Verse 14: Hidecel instead of Tigris urn:cite2:citebne:complutensian.v1:v1p23@0.5271,0.6995,0.2671,0.02943
 
