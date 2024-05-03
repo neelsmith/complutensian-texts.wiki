@@ -8,7 +8,9 @@
 
 **Questions related to the Greek/Latin**
 
-- Book 1 Verse 21: The glossed word "secundum" correlates to the Greek word "κατά", which is an inaccurate vocabulary gloss; in Jerome's translation he uses "super.
+- Genesis: Chapter 1 Verse 21: The glossed word "secundum" correlates to the Greek word "κατά", which is an inaccurate vocabulary gloss; in Jerome's translation he uses "super.
 
-- Book 1 Verse 24: "eorum" urn:cite2:citebne:complutensian.v1:v1p21@0.3044,0.08519,0.03956,0.01301
+- Genesis: Chapter 1 Verse 24: "eorum" urn:cite2:citebne:complutensian.v1:v1p21@0.3044,0.08519,0.03956,0.01301
+
+- Genesis: Chapter 2 Verse 5: "qr"? - Is this quia, or another word? urn:cite2:citebne:complutensian.v1:v1p22@0.2213,0.7354,0.2684,0.03810
 
