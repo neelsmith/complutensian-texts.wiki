@@ -13,6 +13,7 @@
 - `complutensian-spacing-markers`: view Complutensian's alignment of Latin and Hebrew texts
 - `complutensian_token_alignments`: displays parallel Hebrew and Latin tokens
 - `tokenindexreff`: find passage reference at the level of an individual token
+- `passage-plus-images`: read Vulgate text with link to image of page
 
 ### Analyze and explore textual content
 
