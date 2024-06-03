@@ -1,0 +1,1 @@
+Errors found in creating the digital Complutensian Polyglot Bible. 
