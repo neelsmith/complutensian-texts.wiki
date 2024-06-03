@@ -4,7 +4,7 @@
 ### Find page images
 
 - `imageforverse`: find an image for a text reference
-
+- `toc`: table of contents: find image for the opening page of major divisions of the Complutensian Bible
 
 ### Edit and view content of Complutensian
 
