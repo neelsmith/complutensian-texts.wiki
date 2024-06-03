@@ -23,6 +23,7 @@
 
 In progress:
 
+- `glossing-vocabulary`
 - `syntactic-alignment`
 - `semantic-pairings`
 - `semantic-alignment `
