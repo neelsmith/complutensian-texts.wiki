@@ -1,1 +1,0 @@
-- Verses 1.1-1.3 Not showing in validator (Septuagint latin glosses)
