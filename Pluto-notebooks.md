@@ -14,6 +14,6 @@
 - `complutensian_token_alignments`: displays parallel Hebrew and Latin tokens
 - `tokenindexreff`: find passage reference at the level of an individual token
 
-### Analyze textual content
+### Analyze and explore textual content
 
 - `parseverse`: morphological parse Greek text of the Septuagint
