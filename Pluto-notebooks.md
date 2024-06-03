@@ -17,3 +17,8 @@
 ### Analyze and explore textual content
 
 - `parseverse`: morphological parse Greek text of the Septuagint
+
+
+In progress:
+
+- `syntactic-alignment`
