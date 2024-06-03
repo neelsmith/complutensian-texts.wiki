@@ -14,6 +14,7 @@
 - `complutensian_token_alignments`: displays parallel Hebrew and Latin tokens
 - `tokenindexreff`: find passage reference at the level of an individual token
 - `passage-plus-images`: read Vulgate text with link to image of page
+- `pairedreader`: juxtapose any two of the four Biblical texts in the Complutensian Bible
 
 ### Analyze and explore textual content
 
