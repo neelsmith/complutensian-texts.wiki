@@ -22,3 +22,5 @@
 In progress:
 
 - `syntactic-alignment`
+- `semantic-pairings`
+- `semantic-alignment `
