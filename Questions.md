@@ -7,6 +7,8 @@
 - Why are there underlined phrases on page 22 of the Targum Onkelos Latin gloss?
 urn:cite2:citebne:complutensian.v1:v1p22@0.2218,0.7596,0.2684,0.02138
 urn:cite2:citebne:complutensian.v1:v1p22@0.2218,0.7770,0.2676,0.03098
+...Also in Chapter 4
+urn:cite2:citebne:complutensian.v1:v1p27@0.5280,0.8615,0.2729,0.03563
 
 **Questions related to the Greek/Latin**
 
