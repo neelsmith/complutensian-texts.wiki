@@ -1,3 +1,4 @@
+-p81: typo on page number, says XXVI instead of XXV
 **Abbreviations**
 - How often do abbreviations appear in the Latin glosses of the Targum Onkelos in comparison to the Latin glosses of the Septuagint?
 
