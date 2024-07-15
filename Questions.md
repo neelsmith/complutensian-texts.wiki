@@ -1,4 +1,5 @@
 -p81: typo on page number, says XXVI instead of XXV
+-urn:cite2:citebne:complutensian.v1:v1a_p5@0.2129,0.3011,0.08711,0.01611 humiliaueris, the "u" is slightly cut off. 
 **Abbreviations**
 - How often do abbreviations appear in the Latin glosses of the Targum Onkelos in comparison to the Latin glosses of the Septuagint?
 
